@@ -29,7 +29,8 @@ needs `contents: read`, including for private repositories.
 Publishing a stable draft or promoting an existing prerelease to stable triggers
 the action. Drafts and prereleases are not uploaded. It uses the ZIP assets
 attached to that release, never GitHub's generated source archives or rebuilt mods.
-Build release ZIPs with [anno-mod-build](https://github.com/jakobharder/anno-mod-build).
+Build release ZIPs with annomod v3 through
+[anno-mod-build](https://github.com/jakobharder/anno-mod-build).
 
 The main `modinfo.json` must be at the ZIP root or inside its enclosing mod folder:
 
